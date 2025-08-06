@@ -1,0 +1,6 @@
+artifact_location: file:///Users/lukasanader/Desktop/mlops_project/mlruns/364460322811981650
+creation_time: 1753638770642
+experiment_id: '364460322811981650'
+last_update_time: 1753638770642
+lifecycle_stage: active
+name: churn_monitoring

@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/lukasanader/Desktop/mlops_project/mlruns/364460322811981650/b9b29bf2c0f2498cacafefdd6a424090/artifacts
+end_time: 1753703285067
+entry_point_name: ''
+experiment_id: '364460322811981650'
+lifecycle_stage: active
+run_id: b9b29bf2c0f2498cacafefdd6a424090
+run_name: drift_detection_2025-07-28T11:48:04.953589
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1753703285038
+status: 3
+tags: []
+user_id: lukasanader

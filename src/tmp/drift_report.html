@@ -1,0 +1,17 @@
+
+        <html>
+        <head>
+            <title>Drift Detection Report</title>
+            <style>
+                body { font-family: Arial, sans-serif; margin: 20px; }
+                .header { background-color: #f0f0f0; padding: 10px; border-radius: 5px; }
+                .metric { margin: 10px 0; padding: 10px; border-left: 4px solid #ccc; }
+                .drifted { border-left-color: #ff4444; background-color: #fff5f5; }
+                .stable { border-left-color: #44ff44; background-color: #f5fff5; }
+                table { border-collapse: collapse; width: 100%; margin-top: 20px; }
+                th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+                th { background-color: #f2f2f2; }
+            </style>
+        </head>
+        <body>
+        <div class='header'><h2>Drift Detection Report</h2><p>Generated at: 2025-08-03T12:07:34.214826</p></div><table><tr><th>Feature</th><th>Status</th><th>P-Value</th><th>KS Statistic</th></tr><tr class='drifted'><td>MonthlyCharges</td><td>Drifted</td><td>0.0000</td><td>0.1234</td></tr><tr class='drifted'><td>tenure</td><td>Drifted</td><td>0.0038</td><td>0.0298</td></tr><tr class='stable'><td>TotalCharges</td><td>Stable</td><td>0.5562</td><td>0.0134</td></tr><tr class='stable'><td>SeniorCitizen</td><td>Stable</td><td>1.0000</td><td>0.0000</td></tr></table></body></html>
